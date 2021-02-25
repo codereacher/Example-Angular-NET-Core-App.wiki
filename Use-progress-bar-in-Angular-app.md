@@ -1,0 +1,1 @@
+This article explains how to use a progress bar in an Angular app.
